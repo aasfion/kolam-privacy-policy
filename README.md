@@ -2,7 +2,7 @@
 
     **Last updated:** January 1, 2027
 
-    This Privacy Policy explains how **aasfion** ("we", "us", or "our") handles information when you use the
+    This Privacy Policy explains how **AgathiyaTamil** ("we", "us", or "our") handles information when you use the
     **Kolam** Android mobile application (the "App").
 
     By installing or using the App, you agree to the practices described in this Privacy Policy.
